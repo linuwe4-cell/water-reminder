@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Water Reminder</title>
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app theme-aurora" id="app">
+
+    <div class="header">
+      <h1>Water Reminder</h1>
+      <p class="subtitle">Build a healthy hydration habit</p>
+    </div>
+
+    <div class="section">
+      <label>Theme</label>
+      <select id="themeSelector">
+        <option value="theme-aurora">Aurora Blue</option>
+        <option value="theme-calm">Calm Wellness</option>
+        <option value="theme-fitness">Fitness Green</option>
+        <option value="theme-sunset">Sunset</option>
+        <option value="theme-minimal">Minimal Light</option>
+        <option value="theme-darkpro">Dark Pro</option>
+
+        <option value="theme-neon">Neon Pulse</option>
+        <option value="theme-matcha">Matcha Soft</option>
+        <option value="theme-rose">Rose Quartz</option>
+        <option value="theme-cyber">Cyber Slate</option>
+        <option value="theme-desert">Desert Sand</option>
+      </select>
+    </div>
+
+    <div class="section">
+      <label>Reminder Interval</label>
+      <select id="interval">
+        <option value="10">Every 10 minutes</option>
+        <option value="20">Every 20 minutes</option>
+        <option value="30">Every 30 minutes</option>
+        <option value="40">Every 40 minutes</option>
+        <option value="50">Every 50 minutes</option>
+        <option value="60">Every 1 hour</option>
+      </select>
+    </div>
+
+    <div class="section">
+      <label>Do Not Disturb</label>
+      <div class="dnd">
+        <input type="time" id="dndStart">
+        <span>to</span>
+        <input type="time" id="dndEnd">
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button id="start">Start</button>
+      <button id="stop">Stop</button>
+    </div>
+
+    <div id="status" class="status">Idle</div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

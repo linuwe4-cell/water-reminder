@@ -1,0 +1,209 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background: #f4f6fb;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* APP CARD */
+.app {
+  width: 360px;
+  padding: 28px;
+  border-radius: 22px;
+  transition: background 0.4s, color 0.4s;
+  box-shadow:
+    0 40px 80px rgba(0,0,0,0.15),
+    inset 0 1px 0 rgba(255,255,255,0.5);
+}
+
+/* HEADER */
+.header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+/* SECTIONS */
+.section {
+  margin-top: 18px;
+}
+
+label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+/* INPUTS */
+select, input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: rgba(255,255,255,0.7);
+  backdrop-filter: blur(6px);
+}
+
+/* DND */
+.dnd {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 14px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+/* STATUS */
+.status {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+/* ========================= */
+/* THEMES */
+/* ========================= */
+
+.theme-aurora {
+  background: linear-gradient(135deg, #e6f0ff, #f5faff);
+  color: #0a2540;
+}
+.theme-aurora button {
+  background: linear-gradient(135deg, #007cf0, #00dfd8);
+  color: white;
+}
+
+.theme-calm {
+  background: linear-gradient(135deg, #f0fdf9, #e6fffa);
+  color: #065f46;
+}
+.theme-calm button {
+  background: linear-gradient(135deg, #14b8a6, #22c55e);
+  color: white;
+}
+
+.theme-fitness {
+  background: linear-gradient(135deg, #ecfeff, #f0fdf4);
+  color: #064e3b;
+}
+.theme-fitness button {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.theme-sunset {
+  background: linear-gradient(135deg, #fff7ed, #ffedd5);
+  color: #7c2d12;
+}
+.theme-sunset button {
+  background: linear-gradient(135deg, #fb7185, #f97316);
+  color: white;
+}
+
+.theme-minimal {
+  background: linear-gradient(135deg, #ffffff, #f8fafc);
+  color: #0f172a;
+}
+.theme-minimal button {
+  background: #0f172a;
+  color: white;
+}
+
+.theme-darkpro {
+  background: linear-gradient(135deg, #020617, #020617);
+  color: #e5e7eb;
+}
+.theme-darkpro select,
+.theme-darkpro input {
+  background: rgba(255,255,255,0.08);
+  color: #e5e7eb;
+}
+.theme-darkpro button {
+  background: linear-gradient(135deg, #6366f1, #3b82f6);
+  color: white;
+}
+
+/* EXTRA THEMES */
+.theme-neon {
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e5e7eb;
+}
+.theme-neon button {
+  background: linear-gradient(135deg, #22d3ee, #a855f7);
+  color: black;
+}
+
+.theme-matcha {
+  background: linear-gradient(135deg, #f7fee7, #ecfccb);
+  color: #365314;
+}
+.theme-matcha button {
+  background: linear-gradient(135deg, #65a30d, #4d7c0f);
+  color: white;
+}
+
+.theme-rose {
+  background: linear-gradient(135deg, #fff1f2, #ffe4e6);
+  color: #881337;
+}
+.theme-rose button {
+  background: linear-gradient(135deg, #fb7185, #f43f5e);
+  color: white;
+}
+
+.theme-cyber {
+  background: linear-gradient(135deg, #0f172a, #111827);
+  color: #c7d2fe;
+}
+.theme-cyber select,
+.theme-cyber input {
+  background: rgba(255,255,255,0.08);
+  color: #c7d2fe;
+}
+.theme-cyber button {
+  background: linear-gradient(135deg, #6366f1, #22d3ee);
+  color: black;
+}
+
+.theme-desert {
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  color: #78350f;
+}
+.theme-desert button {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: white;
+}
